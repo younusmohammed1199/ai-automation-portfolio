@@ -1,6 +1,6 @@
 # Utility take-off automation
 
-**Role:** owner and builder. **Period:** July to September 2026. **Stack:** AutoLISP, Visual LISP, PowerShell, headless AutoCAD, Excel automation.
+**Role:** owner and builder. **Stack:** AutoLISP, Visual LISP, PowerShell, headless AutoCAD, Excel automation.
 
 ## Summary
 

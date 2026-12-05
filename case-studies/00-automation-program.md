@@ -1,10 +1,10 @@
 # The automation program
 
-**Role:** program lead and lead project manager for AI automation. I set the direction, designed the tools, led the team of 4 that built them, guided the logic of every build, approved each tool's production rollout, acted as the bridge between the designers and the developers, and built tools myself. **Period:** May 2026 to present. **Team:** 4 people, plus the design team as customers and reviewers.
+**Role:** program lead and lead project manager for AI automation. I set the direction, designed the tools, led the team of 4 that built them, guided the logic of every build, approved each tool's production rollout, acted as the bridge between the designers and the developers, and built tools myself. **Period:** December 2024 to present. **Team:** 4 people, plus the design team as customers and reviewers.
 
 ## Summary
 
-A utility design team spends most of its drafting time on work that follows rules: numbering callouts, dimensioning conduit against curbs, placing road labels, measuring quantities, retyping notes. In five months the program turned ten of those tasks into automation tools, and I approved all ten for production rollout to the design team. The tools are rule-based geometry engines built with AI-assisted development, and each one was validated against designers' finished work before release.
+A utility design team spends most of its drafting time on work that follows rules: numbering callouts, dimensioning conduit against curbs, placing road labels, measuring quantities, retyping notes. Over two years the program turned ten of those tasks into automation tools, and I approved all ten for production rollout to the design team. The tools are rule-based geometry engines built with AI-assisted development, and each one was validated against designers' finished work before release.
 
 ## The problem
 
@@ -30,7 +30,7 @@ flowchart LR
     F -->|accepted| G[Portable release<br/>and guide]
 ```
 
-1. **Intake.** I picked the tasks by hours spent and by how well the rules could be stated. Small proofs of concept came first: the earliest, in May 2026, extracted exemption notes from one sheet into a schedule and flagged 4 of 19 for review.
+1. **Intake.** I picked the tasks by hours spent and by how well the rules could be stated. Small proofs of concept came first. One early example extracted exemption notes from a single sheet into a schedule and flagged 4 of 19 for review.
 2. **Rules.** I wrote each task down as a designer does it, with the exceptions, and turned it into acceptance criteria.
 3. **Diagram before code.** Every new rule was drawn as a picture of what the tool would do. I checked it against a real drawing and corrected it before anything was built. The take-off tool has 31 of these.
 4. **Build.** The developers built the tools using Claude Code as a development tool, and I guided the logic throughout: what a rule should do, which edge case comes next, and when an answer was wrong. I built two tools the same way.

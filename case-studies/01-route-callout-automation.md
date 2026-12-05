@@ -1,6 +1,6 @@
 # Route callout and construction-notes automation
 
-**Role:** owner and builder. **Period:** May 2026 to present. **Stack:** AutoLISP, Visual LISP, PowerShell, DXF, Excel automation.
+**Role:** owner and builder. **Stack:** AutoLISP, Visual LISP, PowerShell, DXF, Excel automation.
 
 ## Summary
 
@@ -108,4 +108,4 @@ The time figures are estimates, not stopwatch timings.
 
 ## My role
 
-I own this tool end to end. I wrote the placement and numbering rules from how designers do the work, built it using AI-assisted development tools, tested every change in AutoCAD on real packages, built the comparison against the designer's package, and prepared the internal results presentation. I released version 1.0 to the design team in July 2026. The tool has had more than a dozen dated updates, including a batch mode, support for a second workbook template and support for regional permit sheets.
+I own this tool end to end. I wrote the placement and numbering rules from how designers do the work, built it using AI-assisted development tools, tested every change in AutoCAD on real packages, built the comparison against the designer's package, and prepared the internal results presentation. I released version 1.0 to the design team. The tool has had more than a dozen dated updates, including a batch mode, support for a second workbook template and support for regional permit sheets.

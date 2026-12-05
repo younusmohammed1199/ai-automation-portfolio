@@ -10,7 +10,7 @@ I lead AI automation at an engineering firm, as lead project manager across its 
 |---|---|---|
 | [A drafting workflow](case-studies/01-route-callout-automation.md) that took 15 to 19 hours per permit package | Built a rule-based CAD tool with Claude Code | About 1 hour per package. 97% match with expert output across 54 sheets |
 | [Quantity estimation](case-studies/02-utility-takeoff-automation.md) measured by hand from engineering drawings | Built a measurement engine that marks every run for review | Within 0.1% of the expert's manual figure. A blind test reproduced verified results |
-| [Eight more automation tools](#every-tool-in-the-suite) across the design team | Led them as project manager: scope, logic guidance, acceptance criteria and production approval | All 10 tools approved for production in 5 months, including label placement at 98 to 99% agreement with experts |
+| [Eight more automation tools](#every-tool-in-the-suite) across the design team | Led them as project manager: scope, logic guidance, acceptance criteria and production approval | All 10 tools approved for production over two years, including label placement at 98 to 99% agreement with experts |
 | [An international consortium bid](case-studies/04-bids-and-proposals.md) in a country new to the team | AI-assisted research into the funder's eligibility rules, local licensing and partners | A 12-page eligibility brief in about two days, 7 local firms contacted, 7 team resumes collected |
 | [A scanner proposed for automation](case-studies/04-bids-and-proposals.md#2-evaluating-inspection-technology-before-buying-it) on a won 6,329-pole inspection contract | AI-assisted evaluation of 17 inspection items, with a camera resolution model | An item-by-item answer, with 4 vendor questions as the gate before purchase |
 
@@ -62,7 +62,7 @@ Bids land in unfamiliar territory with a deadline. I used AI research to produce
 
 ### Leading the automation program
 
-Ten automation tools in 5 months, delivered by a team of 4 that I led as project manager. I guided the logic of every build, bridged the designers and the developers, and approved each tool's production rollout.
+Ten automation tools over two years, delivered by a team of 4 that I led as project manager. I guided the logic of every build, bridged the designers and the developers, and approved each tool's production rollout.
 
 [Read the case study](case-studies/00-automation-program.md) · [Release engineering and a root-cause story](case-studies/03-dimensioning-release-and-root-cause.md)
 

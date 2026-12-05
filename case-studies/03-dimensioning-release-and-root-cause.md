@@ -1,6 +1,6 @@
 # Dimensioning tool: release and root cause
 
-**Role:** program lead for the tool. A developer on my team wrote the engine under my direction. **Period:** August to September 2026. **Stack:** AutoLISP, Python, DXF.
+**Role:** program lead for the tool. A developer on my team wrote the engine under my direction. **Stack:** AutoLISP, Python, DXF.
 
 ## Summary
 
