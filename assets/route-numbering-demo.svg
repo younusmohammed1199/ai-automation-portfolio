@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="998" height="578" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="40" y="38" font-size="20" font-weight="600" fill="#111827">Route walk and callout numbering</text>
+<text x="40" y="58" font-size="13" fill="#4b5563">Synthetic network. Callouts are numbered in walk order; lengths round up to whole metres.</text>
+<line x1="703.0" y1="356.0" x2="547.0" y2="356.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="547.0" y1="473.0" x2="365.0" y2="421.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="261.0" y1="135.0" x2="339.0" y2="499.0" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="105.0" y1="421.0" x2="287.0" y2="421.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="287.0" y1="421.0" x2="365.0" y2="421.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="365.0" y1="421.0" x2="443.0" y2="421.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="365.0" y1="421.0" x2="365.0" y2="265.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="443.0" y1="421.0" x2="547.0" y2="356.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="547.0" y1="356.0" x2="547.0" y2="473.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="547.0" y1="356.0" x2="703.0" y2="356.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="365.0" y1="265.0" x2="365.0" y2="135.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="365.0" y1="135.0" x2="261.0" y2="135.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<line x1="157.0" y1="499.0" x2="339.0" y2="499.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<circle cx="287.0" cy="421.0" r="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="365.0" cy="265.0" r="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="105.0" y1="421.0" x2="105.0" y2="389.8" stroke="#111827" stroke-width="1.2"/>
+<circle cx="105.0" cy="421.0" r="5.5" fill="#0f766e"/>
+<circle cx="105.0" cy="389.8" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="105.0" y="394.8" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">1</text>
+<line x1="365.0" y1="421.0" x2="365.0" y2="452.2" stroke="#111827" stroke-width="1.2"/>
+<circle cx="365.0" cy="421.0" r="5.5" fill="#7c3aed"/>
+<circle cx="365.0" cy="452.2" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="365.0" y="457.2" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">2</text>
+<line x1="443.0" y1="421.0" x2="443.0" y2="452.2" stroke="#111827" stroke-width="1.2"/>
+<circle cx="443.0" cy="421.0" r="5.5" fill="#b45309"/>
+<circle cx="443.0" cy="452.2" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="443.0" y="457.2" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">3</text>
+<line x1="547.0" y1="356.0" x2="547.0" y2="324.8" stroke="#111827" stroke-width="1.2"/>
+<circle cx="547.0" cy="356.0" r="5.5" fill="#7c3aed"/>
+<circle cx="547.0" cy="324.8" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="547.0" y="329.8" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">4</text>
+<line x1="703.0" y1="356.0" x2="734.2" y2="356.0" stroke="#111827" stroke-width="1.2"/>
+<circle cx="703.0" cy="356.0" r="5.5" fill="#0f766e"/>
+<circle cx="734.2" cy="356.0" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="734.2" y="361.0" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">5</text>
+<line x1="547.0" y1="473.0" x2="578.2" y2="473.0" stroke="#111827" stroke-width="1.2"/>
+<circle cx="547.0" cy="473.0" r="5.5" fill="#0f766e"/>
+<circle cx="578.2" cy="473.0" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="578.2" y="478.0" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">6</text>
+<line x1="365.0" y1="135.0" x2="396.2" y2="135.0" stroke="#111827" stroke-width="1.2"/>
+<circle cx="365.0" cy="135.0" r="5.5" fill="#b45309"/>
+<circle cx="396.2" cy="135.0" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="396.2" y="140.0" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">7</text>
+<line x1="261.0" y1="135.0" x2="261.0" y2="103.8" stroke="#111827" stroke-width="1.2"/>
+<circle cx="261.0" cy="135.0" r="5.5" fill="#0f766e"/>
+<circle cx="261.0" cy="103.8" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="261.0" y="108.8" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">8</text>
+<line x1="339.0" y1="499.0" x2="370.2" y2="499.0" stroke="#111827" stroke-width="1.2"/>
+<circle cx="339.0" cy="499.0" r="5.5" fill="#0f766e"/>
+<circle cx="370.2" cy="499.0" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="370.2" y="504.0" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">9</text>
+<line x1="157.0" y1="499.0" x2="157.0" y2="467.8" stroke="#111827" stroke-width="1.2"/>
+<circle cx="157.0" cy="499.0" r="5.5" fill="#0f766e"/>
+<circle cx="157.0" cy="467.8" r="13.0" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+<text x="157.0" y="472.8" font-size="14" font-weight="600" text-anchor="middle" fill="#111827">10</text>
+<circle cx="40" cy="548" r="5.5" fill="#0f766e"/>
+<text x="52" y="552" font-size="13" fill="#374151">Route end</text>
+<circle cx="142" cy="548" r="5.5" fill="#7c3aed"/>
+<text x="154" y="552" font-size="13" fill="#374151">Junction</text>
+<circle cx="236" cy="548" r="5.5" fill="#b45309"/>
+<text x="248" y="552" font-size="13" fill="#374151">Bend of 30° or more</text>
+<circle cx="418" cy="548" r="4" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+<text x="430" y="552" font-size="13" fill="#374151">Drafting break, ignored</text>
+<line x1="608" y1="548" x2="636" y2="548" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="644" y="552" font-size="13" fill="#374151">Jump</text>
+<text x="770" y="88" font-size="14" font-weight="600" fill="#111827">Schedule</text>
+<text x="770" y="110" font-size="13" fill="#6b7280">From</text>
+<text x="830" y="110" font-size="13" fill="#6b7280">To</text>
+<text x="960" y="110" font-size="13" fill="#6b7280" text-anchor="end">Length (m)</text>
+<line x1="770" y1="118" x2="960" y2="118" stroke="#d0d7de"/>
+<text x="770" y="140" font-size="14" fill="#111827">1</text>
+<text x="830" y="140" font-size="14" fill="#111827">2</text>
+<text x="960" y="140" font-size="14" fill="#111827" text-anchor="end">100</text>
+<text x="770" y="164" font-size="14" fill="#111827">2</text>
+<text x="830" y="164" font-size="14" fill="#111827">3</text>
+<text x="960" y="164" font-size="14" fill="#111827" text-anchor="end">30</text>
+<text x="770" y="188" font-size="14" fill="#111827">3</text>
+<text x="830" y="188" font-size="14" fill="#111827">4</text>
+<text x="960" y="188" font-size="14" fill="#111827" text-anchor="end">48</text>
+<text x="770" y="212" font-size="14" fill="#111827">4</text>
+<text x="830" y="212" font-size="14" fill="#111827">5</text>
+<text x="960" y="212" font-size="14" fill="#111827" text-anchor="end">60</text>
+<text x="770" y="236" font-size="14" fill="#111827">4</text>
+<text x="830" y="236" font-size="14" fill="#111827">6</text>
+<text x="960" y="236" font-size="14" fill="#111827" text-anchor="end">45</text>
+<text x="770" y="260" font-size="14" fill="#111827">2</text>
+<text x="830" y="260" font-size="14" fill="#111827">7</text>
+<text x="960" y="260" font-size="14" fill="#111827" text-anchor="end">110</text>
+<text x="770" y="284" font-size="14" fill="#111827">7</text>
+<text x="830" y="284" font-size="14" fill="#111827">8</text>
+<text x="960" y="284" font-size="14" fill="#111827" text-anchor="end">40</text>
+<text x="770" y="308" font-size="14" fill="#111827">9</text>
+<text x="830" y="308" font-size="14" fill="#111827">10</text>
+<text x="960" y="308" font-size="14" fill="#111827" text-anchor="end">70</text>
+<line x1="770" y1="318" x2="960" y2="318" stroke="#d0d7de"/>
+<text x="770" y="338" font-size="14" font-weight="600" fill="#111827">Total</text>
+<text x="960" y="338" font-size="14" font-weight="600" fill="#111827" text-anchor="end">503</text>
+</svg>

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Never publish drawings, workbooks or exports
+*.dwg
+*.dxf
+*.bak
+*.dwl
+*.dwl2
+*.xlsx
+*.xlsm
+*.docx
+*.pptx
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
